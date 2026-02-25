@@ -1,0 +1,43 @@
+# Third-Party Licenses
+
+This project includes or depends on the following third-party software:
+
+## Python Dependencies
+
+| Package | License |
+|---------|---------|
+| FastAPI | MIT |
+| uvicorn | BSD-3-Clause |
+| SQLAlchemy | MIT |
+| aiomysql | MIT |
+| redis | MIT |
+| boto3 | Apache-2.0 |
+| PyJWT | MIT |
+| cryptography | Apache-2.0 / BSD-3-Clause |
+| strands-agents | Apache-2.0 |
+| strands-agents-tools | Apache-2.0 |
+| bedrock-agentcore | Apache-2.0 |
+| httpx | BSD-3-Clause |
+| pydantic | MIT |
+| python-dotenv | BSD-3-Clause |
+| python-multipart | Apache-2.0 |
+
+## Frontend Dependencies
+
+| Package | License |
+|---------|---------|
+| React | MIT |
+| React DOM | MIT |
+| React Router | MIT |
+| Vite | MIT |
+| Tailwind CSS | MIT |
+| react-markdown | MIT |
+| remark-gfm | MIT |
+| marked | MIT |
+| pako | MIT / Zlib |
+
+## Bundled Assets
+
+| Asset | License | Source |
+|-------|---------|--------|
+| NICE DCV Web Client SDK | DCV EULA | https://docs.aws.amazon.com/dcv/ |

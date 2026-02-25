@@ -1,0 +1,484 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "description": "AWS service types to draw.io mxGraph style mapping",
+    "icon_set": "AWS Architecture Icons 2024",
+    "last_updated": "2025-01-01"
+  },
+  "categories": {
+    "Compute": {
+      "color": "#ED7100",
+      "group_style": "fillColor=#FFF7ED;strokeColor=#ED7100;dashed=1;rounded=1;arcSize=10;"
+    },
+    "Storage": {
+      "color": "#3F8624",
+      "group_style": "fillColor=#F2F8EF;strokeColor=#3F8624;dashed=1;rounded=1;arcSize=10;"
+    },
+    "Database": {
+      "color": "#C925D1",
+      "group_style": "fillColor=#FCF2FC;strokeColor=#C925D1;dashed=1;rounded=1;arcSize=10;"
+    },
+    "Network": {
+      "color": "#8C4FFF",
+      "group_style": "fillColor=#F5F0FF;strokeColor=#8C4FFF;dashed=1;rounded=1;arcSize=10;"
+    },
+    "Security": {
+      "color": "#DD344C",
+      "group_style": "fillColor=#FDF2F4;strokeColor=#DD344C;dashed=1;rounded=1;arcSize=10;"
+    },
+    "Application Integration": {
+      "color": "#E7157B",
+      "group_style": "fillColor=#FDF0F6;strokeColor=#E7157B;dashed=1;rounded=1;arcSize=10;"
+    },
+    "Analytics": {
+      "color": "#8C4FFF",
+      "group_style": "fillColor=#F5F0FF;strokeColor=#8C4FFF;dashed=1;rounded=1;arcSize=10;"
+    },
+    "Management": {
+      "color": "#E7157B",
+      "group_style": "fillColor=#FDF0F6;strokeColor=#E7157B;dashed=1;rounded=1;arcSize=10;"
+    },
+    "Containers": {
+      "color": "#ED7100",
+      "group_style": "fillColor=#FFF7ED;strokeColor=#ED7100;dashed=1;rounded=1;arcSize=10;"
+    },
+    "Machine Learning": {
+      "color": "#01A88D",
+      "group_style": "fillColor=#F0FBF8;strokeColor=#01A88D;dashed=1;rounded=1;arcSize=10;"
+    }
+  },
+  "services": [
+    {
+      "type": "EC2",
+      "category": "Compute",
+      "label": "Amazon EC2",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#ED7100;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ec2;"
+    },
+    {
+      "type": "Lambda",
+      "category": "Compute",
+      "label": "AWS Lambda",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#ED7100;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.lambda;"
+    },
+    {
+      "type": "ECS",
+      "category": "Compute",
+      "label": "Amazon ECS",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#ED7100;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ecs;"
+    },
+    {
+      "type": "EKS",
+      "category": "Compute",
+      "label": "Amazon EKS",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#ED7100;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.eks;"
+    },
+    {
+      "type": "Fargate",
+      "category": "Compute",
+      "label": "AWS Fargate",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#ED7100;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.fargate;"
+    },
+    {
+      "type": "Batch",
+      "category": "Compute",
+      "label": "AWS Batch",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#ED7100;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.batch;"
+    },
+    {
+      "type": "Lightsail",
+      "category": "Compute",
+      "label": "Amazon Lightsail",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#ED7100;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.lightsail;"
+    },
+    {
+      "type": "S3",
+      "category": "Storage",
+      "label": "Amazon S3",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#3F8624;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.s3;"
+    },
+    {
+      "type": "EBS",
+      "category": "Storage",
+      "label": "Amazon EBS",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#3F8624;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.elastic_block_store;"
+    },
+    {
+      "type": "EFS",
+      "category": "Storage",
+      "label": "Amazon EFS",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#3F8624;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.elastic_file_system;"
+    },
+    {
+      "type": "FSx",
+      "category": "Storage",
+      "label": "Amazon FSx",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#3F8624;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.fsx;"
+    },
+    {
+      "type": "Glacier",
+      "category": "Storage",
+      "label": "Amazon S3 Glacier",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#3F8624;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.glacier;"
+    },
+    {
+      "type": "RDS",
+      "category": "Database",
+      "label": "Amazon RDS",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#C925D1;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.rds;"
+    },
+    {
+      "type": "DynamoDB",
+      "category": "Database",
+      "label": "Amazon DynamoDB",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#C925D1;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.dynamodb;"
+    },
+    {
+      "type": "ElastiCache",
+      "category": "Database",
+      "label": "Amazon ElastiCache",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#C925D1;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.elasticache;"
+    },
+    {
+      "type": "Redshift",
+      "category": "Database",
+      "label": "Amazon Redshift",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#C925D1;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.redshift;"
+    },
+    {
+      "type": "Aurora",
+      "category": "Database",
+      "label": "Amazon Aurora",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#C925D1;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.aurora;"
+    },
+    {
+      "type": "Neptune",
+      "category": "Database",
+      "label": "Amazon Neptune",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#C925D1;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.neptune;"
+    },
+    {
+      "type": "DocumentDB",
+      "category": "Database",
+      "label": "Amazon DocumentDB",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#C925D1;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.documentdb_with_mongodb_compatibility;"
+    },
+    {
+      "type": "VPC",
+      "category": "Network",
+      "label": "Amazon VPC",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.vpc;"
+    },
+    {
+      "type": "CloudFront",
+      "category": "Network",
+      "label": "Amazon CloudFront",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudfront;"
+    },
+    {
+      "type": "Route53",
+      "category": "Network",
+      "label": "Amazon Route 53",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.route_53;"
+    },
+    {
+      "type": "APIGateway",
+      "category": "Application Integration",
+      "label": "Amazon API Gateway",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#E7157B;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.api_gateway;"
+    },
+    {
+      "type": "ELB",
+      "category": "Network",
+      "label": "Elastic Load Balancing",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.elastic_load_balancing;"
+    },
+    {
+      "type": "ALB",
+      "category": "Network",
+      "label": "Application Load Balancer",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.application_load_balancer;"
+    },
+    {
+      "type": "NLB",
+      "category": "Network",
+      "label": "Network Load Balancer",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.network_load_balancer;"
+    },
+    {
+      "type": "DirectConnect",
+      "category": "Network",
+      "label": "AWS Direct Connect",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.direct_connect;"
+    },
+    {
+      "type": "TransitGateway",
+      "category": "Network",
+      "label": "AWS Transit Gateway",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.transit_gateway;"
+    },
+    {
+      "type": "IAM",
+      "category": "Security",
+      "label": "AWS IAM",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#DD344C;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.identity_and_access_management;"
+    },
+    {
+      "type": "Cognito",
+      "category": "Security",
+      "label": "Amazon Cognito",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#DD344C;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cognito;"
+    },
+    {
+      "type": "WAF",
+      "category": "Security",
+      "label": "AWS WAF",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#DD344C;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.waf;"
+    },
+    {
+      "type": "Shield",
+      "category": "Security",
+      "label": "AWS Shield",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#DD344C;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.shield;"
+    },
+    {
+      "type": "KMS",
+      "category": "Security",
+      "label": "AWS KMS",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#DD344C;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.key_management_service;"
+    },
+    {
+      "type": "SecretsManager",
+      "category": "Security",
+      "label": "AWS Secrets Manager",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#DD344C;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.secrets_manager;"
+    },
+    {
+      "type": "GuardDuty",
+      "category": "Security",
+      "label": "Amazon GuardDuty",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#DD344C;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.guardduty;"
+    },
+    {
+      "type": "SQS",
+      "category": "Application Integration",
+      "label": "Amazon SQS",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#E7157B;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.sqs;"
+    },
+    {
+      "type": "SNS",
+      "category": "Application Integration",
+      "label": "Amazon SNS",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#E7157B;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.sns;"
+    },
+    {
+      "type": "EventBridge",
+      "category": "Application Integration",
+      "label": "Amazon EventBridge",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#E7157B;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.eventbridge;"
+    },
+    {
+      "type": "StepFunctions",
+      "category": "Application Integration",
+      "label": "AWS Step Functions",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#E7157B;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.step_functions;"
+    },
+    {
+      "type": "AppSync",
+      "category": "Application Integration",
+      "label": "AWS AppSync",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#E7157B;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.appsync;"
+    },
+    {
+      "type": "Kinesis",
+      "category": "Analytics",
+      "label": "Amazon Kinesis",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.kinesis;"
+    },
+    {
+      "type": "Athena",
+      "category": "Analytics",
+      "label": "Amazon Athena",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.athena;"
+    },
+    {
+      "type": "EMR",
+      "category": "Analytics",
+      "label": "Amazon EMR",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.emr;"
+    },
+    {
+      "type": "Glue",
+      "category": "Analytics",
+      "label": "AWS Glue",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.glue;"
+    },
+    {
+      "type": "QuickSight",
+      "category": "Analytics",
+      "label": "Amazon QuickSight",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.quicksight;"
+    },
+    {
+      "type": "CloudWatch",
+      "category": "Management",
+      "label": "Amazon CloudWatch",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#E7157B;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudwatch;"
+    },
+    {
+      "type": "CloudFormation",
+      "category": "Management",
+      "label": "AWS CloudFormation",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#E7157B;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudformation;"
+    },
+    {
+      "type": "CloudTrail",
+      "category": "Management",
+      "label": "AWS CloudTrail",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#E7157B;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudtrail;"
+    },
+    {
+      "type": "SystemsManager",
+      "category": "Management",
+      "label": "AWS Systems Manager",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#E7157B;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.systems_manager;"
+    },
+    {
+      "type": "ECR",
+      "category": "Containers",
+      "label": "Amazon ECR",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#ED7100;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ecr;"
+    },
+    {
+      "type": "SageMaker",
+      "category": "Machine Learning",
+      "label": "Amazon SageMaker",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#01A88D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.sagemaker;"
+    },
+    {
+      "type": "Bedrock",
+      "category": "Machine Learning",
+      "label": "Amazon Bedrock",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#01A88D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.bedrock;"
+    },
+    {
+      "type": "Comprehend",
+      "category": "Machine Learning",
+      "label": "Amazon Comprehend",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#01A88D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.comprehend;"
+    },
+    {
+      "type": "Rekognition",
+      "category": "Machine Learning",
+      "label": "Amazon Rekognition",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#01A88D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.rekognition;"
+    },
+    {
+      "type": "Lex",
+      "category": "Machine Learning",
+      "label": "Amazon Lex",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#01A88D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.lex;"
+    },
+    {
+      "type": "Textract",
+      "category": "Machine Learning",
+      "label": "Amazon Textract",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#01A88D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.textract;"
+    },
+    {
+      "type": "Translate",
+      "category": "Machine Learning",
+      "label": "Amazon Translate",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#01A88D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.translate;"
+    },
+    {
+      "type": "AutoScaling",
+      "category": "Compute",
+      "label": "Auto Scaling",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#ED7100;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.auto_scaling2;"
+    },
+    {
+      "type": "ElasticBeanstalk",
+      "category": "Compute",
+      "label": "AWS Elastic Beanstalk",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#ED7100;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.elastic_beanstalk;"
+    },
+    {
+      "type": "StorageGateway",
+      "category": "Storage",
+      "label": "AWS Storage Gateway",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#3F8624;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.storage_gateway;"
+    },
+    {
+      "type": "Backup",
+      "category": "Storage",
+      "label": "AWS Backup",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#3F8624;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.backup;"
+    },
+    {
+      "type": "MemoryDB",
+      "category": "Database",
+      "label": "Amazon MemoryDB",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#C925D1;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.memorydb_for_redis;"
+    },
+    {
+      "type": "PrivateLink",
+      "category": "Network",
+      "label": "AWS PrivateLink",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.privatelink;"
+    },
+    {
+      "type": "GlobalAccelerator",
+      "category": "Network",
+      "label": "AWS Global Accelerator",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.global_accelerator;"
+    },
+    {
+      "type": "ACM",
+      "category": "Security",
+      "label": "AWS Certificate Manager",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#DD344C;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.certificate_manager;"
+    },
+    {
+      "type": "Inspector",
+      "category": "Security",
+      "label": "Amazon Inspector",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#DD344C;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.inspector;"
+    },
+    {
+      "type": "MQ",
+      "category": "Application Integration",
+      "label": "Amazon MQ",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#E7157B;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.mq;"
+    },
+    {
+      "type": "OpenSearch",
+      "category": "Analytics",
+      "label": "Amazon OpenSearch Service",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.opensearch_service;"
+    },
+    {
+      "type": "MSK",
+      "category": "Analytics",
+      "label": "Amazon MSK",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.managed_streaming_for_kafka;"
+    },
+    {
+      "type": "Config",
+      "category": "Management",
+      "label": "AWS Config",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#E7157B;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.config;"
+    },
+    {
+      "type": "Organizations",
+      "category": "Management",
+      "label": "AWS Organizations",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#E7157B;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.organizations;"
+    },
+    {
+      "type": "TrustedAdvisor",
+      "category": "Management",
+      "label": "AWS Trusted Advisor",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#E7157B;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.trusted_advisor;"
+    }
+  ]
+}

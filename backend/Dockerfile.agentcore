@@ -1,0 +1,33 @@
+# syntax=docker/dockerfile:1
+# AgentCore Runtime Dockerfile
+# Build for ARM64 (AgentCore default) or AMD64
+FROM python:3.12-slim
+
+WORKDIR /app
+
+# Install dependencies
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    gcc \
+    libc-dev \
+    curl \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Install OpenTelemetry for AgentCore observability
+RUN pip install --no-cache-dir aws-opentelemetry-distro>=0.10.1
+
+COPY . .
+
+# Create non-root user (required by AgentCore) and set permissions
+RUN useradd -m -u 1000 bedrock_agentcore && chown -R bedrock_agentcore:bedrock_agentcore /app
+USER bedrock_agentcore
+
+EXPOSE 8080
+
+HEALTHCHECK --interval=30s --timeout=5s --retries=3 \
+  CMD curl -f http://localhost:8080/health || exit 1
+
+# AgentCore entrypoint with OpenTelemetry instrumentation
+CMD ["opentelemetry-instrument", "python", "-m", "app.agent.agentcore_app"]

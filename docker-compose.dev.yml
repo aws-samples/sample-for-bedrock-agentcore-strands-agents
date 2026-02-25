@@ -1,0 +1,72 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.dev
+    ports:
+      - "8000:8000"
+      - "8765:8765"  # BrowserViewerServer port for DCV live view
+    environment:
+      - DATABASE_URL=mysql+aiomysql://root:${MYSQL_ROOT_PASSWORD:?Set MYSQL_ROOT_PASSWORD in .env}@mysql:3306/zmead?charset=utf8mb4
+      - REDIS_URL=redis://redis:6379/0
+      # AWS credentials are loaded from ./backend/.env file below
+      # Don't override them here with empty ${VAR} which would clear the values
+    env_file:
+      - ./backend/.env
+    volumes:
+      - ./backend:/app
+      - ~/.aws:/root/.aws:ro
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    networks:
+      - zmead-net
+    restart: on-failure
+    command: >
+      sh -c "sleep 5 && uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload"
+
+  mysql:
+    image: mysql:8.4.7
+    environment:
+      - MYSQL_ROOT_PASSWORD=${MYSQL_ROOT_PASSWORD:?Set MYSQL_ROOT_PASSWORD in .env}
+      - MYSQL_DATABASE=zmead
+    ports:
+      - "3306:3306"
+    command: --mysql-native-password=ON
+    security_opt:
+      - no-new-privileges:true
+    read_only: true
+    tmpfs:
+      - /tmp
+      - /run/mysqld
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 5s
+      timeout: 10s
+      retries: 20
+      start_period: 30s
+    volumes:
+      - mysql-data:/var/lib/mysql
+    networks:
+      - zmead-net
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    networks:
+      - zmead-net
+
+networks:
+  zmead-net:
+    driver: bridge
+
+volumes:
+  mysql-data:

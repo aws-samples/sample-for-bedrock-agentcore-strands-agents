@@ -1,0 +1,24 @@
+FROM amazon/aws-lambda-python:3.12@sha256:1965397387bae8db437d907cbb8e17b490edc8912b9ecab6abd394649bd25c1f
+
+# Install dependencies
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt mangum
+
+# Copy application code
+COPY app/ ${LAMBDA_TASK_ROOT}/app/
+
+# Lambda handler
+COPY <<EOF ${LAMBDA_TASK_ROOT}/lambda_handler.py
+from mangum import Mangum
+from app.main import app
+
+handler = Mangum(app, lifespan="off")
+EOF
+
+# Create non-root user
+RUN dnf install -y shadow-utils && useradd -m -u 1000 appuser && dnf clean all
+USER appuser
+
+HEALTHCHECK NONE
+
+CMD ["lambda_handler.handler"]

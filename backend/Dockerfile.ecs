@@ -1,0 +1,38 @@
+# syntax=docker/dockerfile:1
+# 使用 ARG 指定平台，避免 Docker 警告
+ARG TARGETPLATFORM=linux/amd64
+FROM python:3.12-slim
+
+WORKDIR /app
+
+# 安装 curl 用于健康检查
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    gcc \
+    libc-dev \
+    curl \
+    pkg-config \
+    libcairo2-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY . .
+
+# Prevent Python from writing .pyc files (avoids permission errors in read-only layers)
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
+
+# Ensure app files are readable
+RUN chmod -R a+r /app
+
+# Create non-root user
+RUN useradd -m -u 1000 appuser
+USER appuser
+
+EXPOSE 8000
+
+HEALTHCHECK --interval=30s --timeout=5s --retries=3 \
+  CMD curl -f http://localhost:8000/health || exit 1
+
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]

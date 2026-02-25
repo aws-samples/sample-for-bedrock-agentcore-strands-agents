@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "description": "draw.io connection styles and layout configuration for AWS architecture diagrams"
+  },
+  "connection_styles": {
+    "default": "rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#232F3E;strokeWidth=2;fontSize=11;",
+    "dashed": "rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#232F3E;strokeWidth=2;dashed=1;fontSize=11;",
+    "bold": "rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#232F3E;strokeWidth=3;fontSize=11;",
+    "data_flow": "rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3F8624;strokeWidth=2;fontSize=11;endArrow=blockThin;endFill=1;",
+    "network": "rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8C4FFF;strokeWidth=2;fontSize=11;endArrow=blockThin;endFill=1;",
+    "security": "rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DD344C;strokeWidth=2;dashed=1;fontSize=11;endArrow=blockThin;endFill=1;",
+    "bidirectional": "rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#232F3E;strokeWidth=2;fontSize=11;endArrow=blockThin;endFill=1;startArrow=blockThin;startFill=1;"
+  },
+  "group_styles": {
+    "vpc": "fillColor=none;strokeColor=#8C4FFF;dashed=0;verticalAlign=top;fontStyle=1;fontColor=#8C4FFF;whiteSpace=wrap;html=1;rounded=1;arcSize=6;fontSize=14;",
+    "subnet_public": "fillColor=#E8F5E9;strokeColor=#3F8624;dashed=0;verticalAlign=top;fontStyle=1;fontColor=#3F8624;whiteSpace=wrap;html=1;rounded=1;arcSize=6;fontSize=12;",
+    "subnet_private": "fillColor=#E3F2FD;strokeColor=#1565C0;dashed=0;verticalAlign=top;fontStyle=1;fontColor=#1565C0;whiteSpace=wrap;html=1;rounded=1;arcSize=6;fontSize=12;",
+    "availability_zone": "fillColor=none;strokeColor=#147EBA;dashed=1;verticalAlign=top;fontStyle=1;fontColor=#147EBA;whiteSpace=wrap;html=1;rounded=1;arcSize=6;fontSize=12;",
+    "region": "fillColor=none;strokeColor=#147EBA;dashed=1;verticalAlign=top;fontStyle=1;fontColor=#147EBA;whiteSpace=wrap;html=1;rounded=1;arcSize=6;fontSize=14;strokeWidth=2;",
+    "security_group": "fillColor=none;strokeColor=#DD344C;dashed=1;verticalAlign=top;fontStyle=0;fontColor=#DD344C;whiteSpace=wrap;html=1;rounded=1;arcSize=6;fontSize=11;",
+    "generic": "fillColor=#F5F5F5;strokeColor=#666666;dashed=1;verticalAlign=top;fontStyle=1;fontColor=#333333;whiteSpace=wrap;html=1;rounded=1;arcSize=6;fontSize=12;"
+  },
+  "layout": {
+    "component_width": 60,
+    "component_height": 60,
+    "horizontal_gap": 120,
+    "vertical_gap": 100,
+    "group_padding": 40,
+    "title_height": 30,
+    "label_offset": 10
+  },
+  "special_icons": {
+    "Internet": {
+      "label": "Internet",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3E;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.internet_alt2;"
+    },
+    "User": {
+      "label": "Users",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3E;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.users;"
+    },
+    "CorporateDataCenter": {
+      "label": "Corporate Data Center",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3E;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.corporate_data_center;"
+    },
+    "MobileClient": {
+      "label": "Mobile Client",
+      "style": "outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3E;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.mobile_client;"
+    },
+    "AWSCloud": {
+      "label": "AWS Cloud",
+      "style": "points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=14;fontStyle=1;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_aws_cloud_alt;strokeColor=#232F3E;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#232F3E;dashed=0;"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "zmead-infra",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc",
+    "cdk": "cdk",
+    "deploy": "cdk deploy --all",
+    "destroy": "cdk destroy --all",
+    "synth": "cdk synth"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "2.240.0",
+    "constructs": "10.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.7",
+    "aws-cdk": "2.1101.0",
+    "cdk-nag": "2.37.55",
+    "ts-node": "10.9.2",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,381 @@
+{
+  "version": "1.0",
+  "last_updated": "2025-01-01",
+  "mappings": {
+    "aliyun": {
+      "display_name": "阿里云 (Alibaba Cloud)",
+      "products": {
+        "ECS": {
+          "aws_product": "Amazon EC2",
+          "comparison": "Both provide scalable virtual server instances with various instance families for compute, memory, and storage optimization.",
+          "advantages": "EC2 offers broader global region coverage, Graviton processors for better price-performance, and deeper Spot Instance ecosystem.",
+          "differences": "ECS uses a credit-based billing model; EC2 offers more instance type granularity and dedicated hosts options."
+        },
+        "OSS": {
+          "aws_product": "Amazon S3",
+          "comparison": "Both are object storage services with tiered storage classes, lifecycle policies, and cross-region replication.",
+          "advantages": "S3 has more storage classes (6 tiers), stronger ecosystem integrations, and S3 Intelligent-Tiering for automatic cost optimization.",
+          "differences": "OSS uses a different API convention; S3 is the de facto standard for object storage APIs adopted industry-wide."
+        },
+        "RDS (ApsaraDB for RDS)": {
+          "aws_product": "Amazon RDS",
+          "comparison": "Both offer managed relational databases supporting MySQL, PostgreSQL, SQL Server, and MariaDB with automated backups.",
+          "advantages": "AWS RDS supports more engine options including Oracle, and offers RDS Proxy for connection pooling and Multi-AZ with readable standby.",
+          "differences": "ApsaraDB includes PolarDB as a proprietary cloud-native option; AWS offers Aurora as its cloud-native alternative."
+        },
+        "PolarDB": {
+          "aws_product": "Amazon Aurora",
+          "comparison": "Both are cloud-native relational databases with MySQL/PostgreSQL compatibility, offering high performance and auto-scaling storage.",
+          "advantages": "Aurora offers Global Database for cross-region replication, Serverless v2 for auto-scaling, and deeper AWS ecosystem integration.",
+          "differences": "PolarDB supports Oracle compatibility mode; Aurora focuses on MySQL and PostgreSQL compatibility only."
+        },
+        "SLB": {
+          "aws_product": "Elastic Load Balancing (ALB/NLB)",
+          "comparison": "Both provide Layer 4 and Layer 7 load balancing with health checks and auto-scaling integration.",
+          "advantages": "AWS ELB offers ALB with advanced routing rules, NLB for ultra-low latency, and Gateway Load Balancer for third-party appliances.",
+          "differences": "SLB combines L4/L7 in one product; AWS separates into ALB, NLB, and GLB for specialized use cases."
+        },
+        "Function Compute": {
+          "aws_product": "AWS Lambda",
+          "comparison": "Both are serverless compute services that run code in response to events without managing servers.",
+          "advantages": "Lambda has broader event source integrations, Lambda@Edge for CDN-level compute, and SnapStart for faster cold starts.",
+          "differences": "Function Compute supports custom container images natively; Lambda also supports containers but with different size limits."
+        },
+        "ACK (Container Service for Kubernetes)": {
+          "aws_product": "Amazon EKS",
+          "comparison": "Both provide managed Kubernetes services with automated control plane management and worker node scaling.",
+          "advantages": "EKS offers Fargate for serverless pods, EKS Anywhere for hybrid deployments, and deeper IAM integration for pod-level security.",
+          "differences": "ACK includes a serverless Kubernetes option (ASK); EKS achieves similar with Fargate profiles."
+        },
+        "MaxCompute": {
+          "aws_product": "Amazon Redshift",
+          "comparison": "Both are managed data warehouse services for large-scale analytics with SQL query support.",
+          "advantages": "Redshift offers Redshift Serverless, RA3 nodes with managed storage, and AQUA for accelerated queries.",
+          "differences": "MaxCompute uses a pay-per-query model by default; Redshift offers both provisioned and serverless pricing."
+        },
+        "CDN (Alibaba Cloud CDN)": {
+          "aws_product": "Amazon CloudFront",
+          "comparison": "Both are global content delivery networks with edge caching, HTTPS support, and DDoS protection.",
+          "advantages": "CloudFront integrates natively with S3, Lambda@Edge, and CloudFront Functions for edge compute capabilities.",
+          "differences": "Alibaba CDN has stronger edge presence in China; CloudFront has broader global coverage outside China."
+        },
+        "VPC": {
+          "aws_product": "Amazon VPC",
+          "comparison": "Both provide isolated virtual networks with subnets, route tables, security groups, and VPN connectivity.",
+          "advantages": "AWS VPC offers VPC Lattice for service networking, more flexible CIDR management, and Transit Gateway for multi-VPC architectures.",
+          "differences": "Alibaba VPC has a simpler default setup; AWS VPC provides more granular network control and advanced features."
+        },
+        "MNS (Message Notification Service)": {
+          "aws_product": "Amazon SQS / Amazon SNS",
+          "comparison": "MNS combines queue and topic messaging; AWS separates into SQS (queues) and SNS (pub/sub) for clearer separation of concerns.",
+          "advantages": "SQS offers FIFO queues with exactly-once processing, and SNS supports multiple subscription protocols including SMS and email.",
+          "differences": "MNS is a single service; AWS uses SQS + SNS as complementary services for different messaging patterns."
+        },
+        "PAI (Platform for AI)": {
+          "aws_product": "Amazon SageMaker",
+          "comparison": "Both are end-to-end machine learning platforms covering data labeling, training, and model deployment.",
+          "advantages": "SageMaker offers Studio IDE, built-in algorithms, SageMaker Canvas for no-code ML, and JumpStart for foundation models.",
+          "differences": "PAI integrates tightly with Alibaba's data ecosystem; SageMaker integrates with the broader AWS data and analytics stack."
+        },
+        "API Gateway": {
+          "aws_product": "Amazon API Gateway",
+          "comparison": "Both provide managed API creation, publishing, and management with authentication and rate limiting.",
+          "advantages": "AWS API Gateway offers WebSocket APIs, HTTP APIs for lower cost, and native integration with Lambda and IAM.",
+          "differences": "Alibaba API Gateway focuses on Chinese market compliance; AWS API Gateway has broader global availability."
+        },
+        "Redis (ApsaraDB for Redis)": {
+          "aws_product": "Amazon ElastiCache for Redis",
+          "comparison": "Both offer managed Redis with clustering, replication, and automatic failover.",
+          "advantages": "ElastiCache offers Global Datastore for cross-region replication and tight integration with AWS security features.",
+          "differences": "ApsaraDB Redis offers a hybrid storage mode; ElastiCache focuses on pure in-memory performance."
+        },
+        "NAS (File Storage NAS)": {
+          "aws_product": "Amazon EFS",
+          "comparison": "Both provide managed NFS file systems with elastic scaling and multi-AZ availability.",
+          "advantages": "EFS offers Infrequent Access storage class for cost savings and seamless integration with ECS/EKS/Lambda.",
+          "differences": "Alibaba NAS supports SMB protocol natively; EFS is NFS-only but offers better serverless integration."
+        },
+        "DDoS Protection (Anti-DDoS)": {
+          "aws_product": "AWS Shield",
+          "comparison": "Both provide DDoS protection with automatic detection and mitigation for infrastructure-level attacks.",
+          "advantages": "AWS Shield Advanced includes cost protection, 24/7 DDoS Response Team, and integration with WAF and CloudFront.",
+          "differences": "Alibaba Anti-DDoS offers China-specific scrubbing centers; AWS Shield has global protection with CloudFront edge locations."
+        },
+        "Elasticsearch (Alibaba Cloud Elasticsearch)": {
+          "aws_product": "Amazon OpenSearch Service",
+          "comparison": "Both provide managed Elasticsearch/OpenSearch for log analytics, full-text search, and observability.",
+          "advantages": "OpenSearch Service offers UltraWarm and cold storage tiers, serverless option, and is based on the open-source OpenSearch project.",
+          "differences": "Alibaba uses upstream Elasticsearch; AWS migrated to OpenSearch but maintains API compatibility."
+        },
+        "DataWorks": {
+          "aws_product": "AWS Glue",
+          "comparison": "Both are data integration and ETL services for building data pipelines and data catalogs.",
+          "advantages": "AWS Glue offers serverless Spark ETL, Glue Data Catalog as a central metadata store, and Glue Studio for visual ETL.",
+          "differences": "DataWorks is a broader data development platform; Glue focuses specifically on ETL and data cataloging."
+        },
+        "Tablestore": {
+          "aws_product": "Amazon DynamoDB",
+          "comparison": "Both are fully managed NoSQL databases with automatic scaling and single-digit millisecond latency.",
+          "advantages": "DynamoDB offers Global Tables for multi-region replication, DAX for microsecond caching, and on-demand capacity mode.",
+          "differences": "Tablestore supports wide-column and timeline models; DynamoDB uses key-value and document models."
+        },
+        "ActionTrail": {
+          "aws_product": "AWS CloudTrail",
+          "comparison": "Both provide API activity logging and auditing for governance, compliance, and security monitoring.",
+          "advantages": "CloudTrail offers CloudTrail Lake for SQL-based analysis, Insights for anomaly detection, and organization-wide trails.",
+          "differences": "ActionTrail focuses on Chinese compliance requirements; CloudTrail supports global compliance frameworks."
+        }
+      }
+    },
+    "azure": {
+      "display_name": "Microsoft Azure",
+      "products": {
+        "Virtual Machines": {
+          "aws_product": "Amazon EC2",
+          "comparison": "Both provide scalable virtual machines with various instance sizes, OS options, and pricing models.",
+          "advantages": "EC2 offers Graviton processors for better price-performance, more Spot Instance flexibility, and broader instance family selection.",
+          "differences": "Azure VMs integrate deeply with Windows/Active Directory; EC2 offers more Linux-optimized instance types."
+        },
+        "Blob Storage": {
+          "aws_product": "Amazon S3",
+          "comparison": "Both are object storage services with tiered storage, lifecycle management, and geo-redundancy options.",
+          "advantages": "S3 offers more storage classes, S3 Intelligent-Tiering, and is the industry-standard object storage API.",
+          "differences": "Blob Storage uses a container-based hierarchy; S3 uses a flat namespace with prefix-based organization."
+        },
+        "Azure SQL Database": {
+          "aws_product": "Amazon RDS for SQL Server / Amazon Aurora",
+          "comparison": "Both offer managed relational database services with automated backups, patching, and high availability.",
+          "advantages": "Aurora provides up to 5x throughput over standard MySQL and 3x over PostgreSQL, with serverless auto-scaling.",
+          "differences": "Azure SQL is SQL Server-native with unique features like Hyperscale; Aurora is MySQL/PostgreSQL compatible."
+        },
+        "Cosmos DB": {
+          "aws_product": "Amazon DynamoDB",
+          "comparison": "Both are globally distributed NoSQL databases with single-digit millisecond latency and multi-region replication.",
+          "advantages": "DynamoDB offers simpler pricing model, DAX for microsecond caching, and seamless integration with Lambda triggers.",
+          "differences": "Cosmos DB supports multiple data models (document, graph, key-value, column-family); DynamoDB focuses on key-value and document."
+        },
+        "Azure Functions": {
+          "aws_product": "AWS Lambda",
+          "comparison": "Both are serverless compute platforms that execute code in response to events without server management.",
+          "advantages": "Lambda offers more event source integrations, Lambda@Edge, SnapStart for Java, and Graviton-based execution.",
+          "differences": "Azure Functions supports Durable Functions for stateful workflows; Lambda uses Step Functions for orchestration."
+        },
+        "AKS (Azure Kubernetes Service)": {
+          "aws_product": "Amazon EKS",
+          "comparison": "Both provide managed Kubernetes with automated upgrades, scaling, and monitoring integration.",
+          "advantages": "EKS offers Fargate for serverless pods, EKS Anywhere for on-premises, and fine-grained IAM roles for service accounts.",
+          "differences": "AKS offers free control plane; EKS charges for the control plane but provides more customization options."
+        },
+        "Azure CDN": {
+          "aws_product": "Amazon CloudFront",
+          "comparison": "Both are global CDN services with edge caching, HTTPS, and custom domain support.",
+          "advantages": "CloudFront offers Lambda@Edge and CloudFront Functions for edge compute, and native S3 origin integration.",
+          "differences": "Azure CDN offers multiple provider options (Microsoft, Akamai, Verizon); CloudFront is a single integrated service."
+        },
+        "Azure Synapse Analytics": {
+          "aws_product": "Amazon Redshift",
+          "comparison": "Both are enterprise data warehouse services for large-scale analytics with SQL and integration with BI tools.",
+          "advantages": "Redshift offers RA3 nodes with managed storage, AQUA acceleration, and Redshift Serverless for on-demand analytics.",
+          "differences": "Synapse combines data warehousing with Spark and data integration; Redshift focuses on data warehousing with separate Glue for ETL."
+        },
+        "Azure DevOps": {
+          "aws_product": "AWS CodePipeline / AWS CodeBuild / AWS CodeCommit",
+          "comparison": "Both provide CI/CD pipeline services with source control, build, test, and deployment automation.",
+          "advantages": "AWS offers modular services that can be combined flexibly, plus CodeWhisperer for AI-assisted development.",
+          "differences": "Azure DevOps is an all-in-one platform; AWS separates into individual services for more flexibility."
+        },
+        "Event Hubs": {
+          "aws_product": "Amazon Kinesis Data Streams",
+          "comparison": "Both are real-time data streaming services for ingesting and processing large volumes of event data.",
+          "advantages": "Kinesis offers tighter integration with Lambda, Firehose for delivery, and Kinesis Data Analytics for real-time SQL.",
+          "differences": "Event Hubs uses Kafka-compatible API; Kinesis has its own API but offers Amazon MSK for Kafka workloads."
+        },
+        "Azure Machine Learning": {
+          "aws_product": "Amazon SageMaker",
+          "comparison": "Both are end-to-end ML platforms with experiment tracking, model training, and deployment capabilities.",
+          "advantages": "SageMaker offers Canvas for no-code ML, JumpStart for foundation models, and built-in distributed training.",
+          "differences": "Azure ML integrates with Azure DevOps for MLOps; SageMaker uses SageMaker Pipelines and integrates with AWS CI/CD."
+        },
+        "Service Bus": {
+          "aws_product": "Amazon SQS / Amazon SNS",
+          "comparison": "Both provide enterprise messaging with queues and topics for decoupling application components.",
+          "advantages": "SQS offers unlimited throughput, FIFO exactly-once processing, and pay-per-message pricing with no upfront costs.",
+          "differences": "Service Bus supports sessions and transactions natively; SQS focuses on simplicity with FIFO for ordering."
+        },
+        "Azure API Management": {
+          "aws_product": "Amazon API Gateway",
+          "comparison": "Both provide API lifecycle management with authentication, rate limiting, and developer portal capabilities.",
+          "advantages": "API Gateway offers HTTP APIs for lower cost, native Lambda integration, and WebSocket API support.",
+          "differences": "Azure APIM includes a built-in developer portal; API Gateway relies on separate documentation tools."
+        },
+        "Azure Cache for Redis": {
+          "aws_product": "Amazon ElastiCache for Redis",
+          "comparison": "Both offer managed Redis with clustering, replication, and automatic failover for caching and session management.",
+          "advantages": "ElastiCache offers Global Datastore for cross-region replication and reserved node pricing for cost savings.",
+          "differences": "Azure Cache for Redis offers Enterprise tier with RediSearch/RedisBloom modules; ElastiCache focuses on core Redis features."
+        },
+        "Azure Monitor": {
+          "aws_product": "Amazon CloudWatch",
+          "comparison": "Both provide monitoring, logging, and alerting for cloud resources and applications.",
+          "advantages": "CloudWatch offers Contributor Insights, Synthetics for canary monitoring, and tight integration with all AWS services.",
+          "differences": "Azure Monitor includes Application Insights for APM; CloudWatch uses X-Ray as a separate distributed tracing service."
+        },
+        "Azure Active Directory (Entra ID)": {
+          "aws_product": "AWS IAM / AWS IAM Identity Center",
+          "comparison": "Both provide identity and access management with SSO, MFA, and role-based access control.",
+          "advantages": "AWS IAM offers fine-grained resource-level policies, service control policies for organizations, and IAM Roles Anywhere.",
+          "differences": "Azure AD is a full identity provider with B2C capabilities; AWS IAM focuses on cloud resource access with Cognito for B2C."
+        },
+        "Azure Container Instances": {
+          "aws_product": "AWS Fargate",
+          "comparison": "Both provide serverless container execution without managing underlying infrastructure.",
+          "advantages": "Fargate integrates with both ECS and EKS, offers Spot pricing, and provides fine-grained resource allocation.",
+          "differences": "ACI supports container groups; Fargate uses ECS task definitions or EKS pod specs for container orchestration."
+        },
+        "Logic Apps": {
+          "aws_product": "AWS Step Functions",
+          "comparison": "Both are workflow orchestration services for building automated multi-step processes.",
+          "advantages": "Step Functions offers Express Workflows for high-volume processing and direct SDK integrations with 200+ AWS services.",
+          "differences": "Logic Apps provides 400+ pre-built connectors for SaaS; Step Functions focuses on AWS service orchestration."
+        },
+        "Azure Key Vault": {
+          "aws_product": "AWS Secrets Manager / AWS KMS",
+          "comparison": "Both provide secure storage for secrets, keys, and certificates with access control and audit logging.",
+          "advantages": "AWS separates concerns: KMS for encryption keys, Secrets Manager for secrets with automatic rotation.",
+          "differences": "Key Vault combines keys, secrets, and certificates in one service; AWS uses separate specialized services."
+        },
+        "Azure Front Door": {
+          "aws_product": "AWS Global Accelerator / Amazon CloudFront",
+          "comparison": "Both provide global load balancing and acceleration for web applications with DDoS protection.",
+          "advantages": "CloudFront + Global Accelerator together offer edge caching plus TCP/UDP acceleration with Anycast IP addresses.",
+          "differences": "Front Door combines CDN, WAF, and global load balancing; AWS uses separate services for each capability."
+        }
+      }
+    },
+    "gcp": {
+      "display_name": "Google Cloud Platform (GCP)",
+      "products": {
+        "Compute Engine": {
+          "aws_product": "Amazon EC2",
+          "comparison": "Both provide scalable virtual machines with custom machine types, preemptible/spot instances, and global availability.",
+          "advantages": "EC2 offers Graviton processors, more instance families, broader Spot market, and Dedicated Hosts for compliance.",
+          "differences": "Compute Engine offers custom machine types with arbitrary vCPU/memory; EC2 uses predefined instance types with more variety."
+        },
+        "Cloud Storage": {
+          "aws_product": "Amazon S3",
+          "comparison": "Both are object storage services with multiple storage classes, lifecycle policies, and strong consistency.",
+          "advantages": "S3 offers more storage tiers, S3 Intelligent-Tiering, and is the industry-standard object storage API.",
+          "differences": "Cloud Storage uses a unified API across classes; S3 uses separate API calls for some storage class transitions."
+        },
+        "Cloud SQL": {
+          "aws_product": "Amazon RDS",
+          "comparison": "Both offer managed relational databases supporting MySQL, PostgreSQL, and SQL Server with automated maintenance.",
+          "advantages": "RDS supports more engines (Oracle, MariaDB), offers RDS Proxy, and Multi-AZ with readable standby replicas.",
+          "differences": "Cloud SQL offers simpler pricing; RDS provides more configuration options and engine-specific optimizations."
+        },
+        "Cloud Spanner": {
+          "aws_product": "Amazon Aurora Global Database / Amazon DynamoDB Global Tables",
+          "comparison": "Spanner is a globally distributed relational database; Aurora Global Database provides cross-region relational replication.",
+          "advantages": "Aurora offers MySQL/PostgreSQL compatibility with lower cost; DynamoDB Global Tables provide multi-region NoSQL at scale.",
+          "differences": "Spanner offers global strong consistency with SQL; Aurora provides regional strong consistency with global eventual consistency."
+        },
+        "Cloud Functions": {
+          "aws_product": "AWS Lambda",
+          "comparison": "Both are serverless compute services for event-driven code execution without server management.",
+          "advantages": "Lambda offers more event sources, Lambda@Edge, SnapStart, and Graviton-based execution for better performance.",
+          "differences": "Cloud Functions v2 is built on Cloud Run; Lambda is a standalone service with its own execution environment."
+        },
+        "GKE (Google Kubernetes Engine)": {
+          "aws_product": "Amazon EKS",
+          "comparison": "Both provide managed Kubernetes with automated operations, scaling, and security features.",
+          "advantages": "EKS offers Fargate for serverless pods, EKS Anywhere for hybrid, and deep IAM integration for pod security.",
+          "differences": "GKE Autopilot manages nodes automatically; EKS uses Fargate or managed node groups for similar automation."
+        },
+        "BigQuery": {
+          "aws_product": "Amazon Redshift / Amazon Athena",
+          "comparison": "BigQuery is a serverless data warehouse; Redshift is provisioned/serverless, and Athena is serverless query on S3.",
+          "advantages": "Redshift offers RA3 managed storage and AQUA acceleration; Athena provides pay-per-query on S3 data without loading.",
+          "differences": "BigQuery is fully serverless with slot-based pricing; Redshift offers both provisioned and serverless modes."
+        },
+        "Cloud CDN": {
+          "aws_product": "Amazon CloudFront",
+          "comparison": "Both are global CDN services with edge caching, SSL/TLS, and integration with origin services.",
+          "advantages": "CloudFront offers Lambda@Edge and CloudFront Functions for edge compute, and more edge locations globally.",
+          "differences": "Cloud CDN integrates with Google's global network; CloudFront leverages AWS edge locations and Regional Edge Caches."
+        },
+        "Pub/Sub": {
+          "aws_product": "Amazon SNS / Amazon SQS / Amazon Kinesis",
+          "comparison": "Pub/Sub combines messaging and streaming; AWS separates into SNS (pub/sub), SQS (queues), and Kinesis (streaming).",
+          "advantages": "AWS's separated services allow optimized pricing and features for each messaging pattern.",
+          "differences": "Pub/Sub is a unified messaging service; AWS uses purpose-built services for different messaging and streaming needs."
+        },
+        "Vertex AI": {
+          "aws_product": "Amazon SageMaker / Amazon Bedrock",
+          "comparison": "Both are comprehensive AI/ML platforms for training, deploying, and managing ML models and foundation models.",
+          "advantages": "SageMaker offers Canvas for no-code ML; Bedrock provides managed access to multiple foundation models with fine-tuning.",
+          "differences": "Vertex AI integrates Gemini models natively; AWS offers Bedrock for foundation models and SageMaker for custom ML."
+        },
+        "Cloud Run": {
+          "aws_product": "AWS Fargate / AWS App Runner",
+          "comparison": "Both provide serverless container execution with automatic scaling and pay-per-use pricing.",
+          "advantages": "Fargate integrates with ECS/EKS for complex orchestration; App Runner offers simpler deployment for web apps.",
+          "differences": "Cloud Run is based on Knative; Fargate is AWS-native and App Runner is a higher-level abstraction."
+        },
+        "Firestore": {
+          "aws_product": "Amazon DynamoDB",
+          "comparison": "Both are serverless NoSQL databases with automatic scaling, real-time sync, and global distribution options.",
+          "advantages": "DynamoDB offers predictable performance at any scale, DAX caching, and Global Tables for multi-region writes.",
+          "differences": "Firestore offers real-time listeners and offline sync for mobile; DynamoDB Streams provides change data capture."
+        },
+        "Cloud Armor": {
+          "aws_product": "AWS WAF / AWS Shield",
+          "comparison": "Both provide web application firewall and DDoS protection for internet-facing applications.",
+          "advantages": "AWS WAF offers managed rule groups from AWS and partners; Shield Advanced includes DDoS cost protection and 24/7 support.",
+          "differences": "Cloud Armor integrates with Google's global load balancer; AWS WAF integrates with CloudFront, ALB, and API Gateway."
+        },
+        "Memorystore": {
+          "aws_product": "Amazon ElastiCache",
+          "comparison": "Both offer managed Redis and Memcached services with automatic failover and scaling.",
+          "advantages": "ElastiCache offers Global Datastore for cross-region replication and more node type options for optimization.",
+          "differences": "Memorystore supports Redis Cluster mode natively; ElastiCache offers both cluster and non-cluster Redis modes."
+        },
+        "Cloud Logging / Cloud Monitoring": {
+          "aws_product": "Amazon CloudWatch",
+          "comparison": "Both provide centralized logging, metrics collection, dashboards, and alerting for cloud resources.",
+          "advantages": "CloudWatch offers Contributor Insights, Synthetics canaries, and unified metrics/logs/traces in one service.",
+          "differences": "GCP separates logging and monitoring; CloudWatch combines metrics, logs, alarms, and dashboards in one service."
+        },
+        "Anthos": {
+          "aws_product": "Amazon EKS Anywhere / AWS Outposts",
+          "comparison": "Both enable running cloud services in hybrid and multi-cloud environments with consistent management.",
+          "advantages": "EKS Anywhere provides Kubernetes on-premises with AWS support; Outposts extends full AWS infrastructure to on-premises.",
+          "differences": "Anthos focuses on multi-cloud Kubernetes management; AWS focuses on extending AWS to on-premises and edge."
+        },
+        "Cloud IAM": {
+          "aws_product": "AWS IAM",
+          "comparison": "Both provide identity and access management with roles, policies, and service accounts for cloud resources.",
+          "advantages": "AWS IAM offers fine-grained resource-level policies, service control policies, and permission boundaries.",
+          "differences": "GCP IAM uses a resource hierarchy (org/folder/project); AWS IAM uses account-level policies with Organizations for multi-account."
+        },
+        "Dataflow": {
+          "aws_product": "Amazon Kinesis Data Analytics / AWS Glue",
+          "comparison": "Both provide managed data processing for batch and streaming workloads with auto-scaling.",
+          "advantages": "Kinesis Data Analytics offers real-time SQL on streams; Glue provides serverless Spark ETL with a data catalog.",
+          "differences": "Dataflow is based on Apache Beam; AWS uses Kinesis for streaming and Glue for batch ETL."
+        },
+        "Secret Manager": {
+          "aws_product": "AWS Secrets Manager",
+          "comparison": "Both provide secure storage and management of secrets like API keys, passwords, and certificates.",
+          "advantages": "AWS Secrets Manager offers automatic rotation for RDS/Redshift/DocumentDB credentials and cross-account sharing.",
+          "differences": "GCP Secret Manager has simpler pricing; AWS Secrets Manager includes built-in rotation Lambda functions."
+        },
+        "Cloud Interconnect": {
+          "aws_product": "AWS Direct Connect",
+          "comparison": "Both provide dedicated private network connections between on-premises data centers and cloud environments.",
+          "advantages": "Direct Connect offers more partner locations globally, LAG support, and MACsec encryption for 10/100 Gbps connections.",
+          "differences": "Cloud Interconnect offers Partner and Dedicated options; Direct Connect offers hosted and dedicated connections with more bandwidth tiers."
+        }
+      }
+    }
+  }
+}

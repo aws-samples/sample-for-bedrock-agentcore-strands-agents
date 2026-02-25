@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Base URL for resolving relative paths (needed for DCV SDK workers) -->
+    <base href="/" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    
+    <!-- Apple Touch Icon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    
+    <!-- Web App Manifest -->
+    <link rel="manifest" href="/site.webmanifest" />
+    
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#4f46e5" />
+    <meta name="msapplication-TileColor" content="#4f46e5" />
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Zmead AI - Delivery-focused AI agent platform for creating images, videos, documents, and web pages" />
+    <meta name="keywords" content="AI, agent, image generation, video generation, automation" />
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Zmead AI" />
+    <meta property="og:description" content="Delivery-focused AI agent platform" />
+    <meta property="og:image" content="/android-chrome-512x512.png" />
+    <meta property="og:type" content="website" />
+    
+    <title>Zmead AI</title>
+
+    <!-- DCV SDK for browser live view -->
+    <script>
+      // Configure DCV SDK base path before loading
+      // This tells DCV SDK where to find worker scripts
+      window.DCV_BASE_PATH = '/dcv-sdk/dcvjs/';
+      // Also set dcvPath which some versions of DCV SDK use
+      window.dcvPath = '/dcv-sdk/dcvjs/';
+    </script>
+    <script src="/dcv-sdk/dcvjs/dcv.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
